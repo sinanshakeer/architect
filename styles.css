@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    height: 2000px;
+}
+.projects h5{
+    display: inline;
+}
+.project-image{
+    position: relative;
+}
+.project-img-txt{
+    position: absolute;
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 8px 16px;
+}
+.project-image img{
+    width: 100%;
+    height: auto;
+}
+.contact{
+    max-width: 800px;
+    margin: 30px auto;
+}
+form{
+    max-width: 800px;
+}
+form input{
+    display: block;
+    width: 100%;
+    padding: 8px 16px;
+    margin: 20px 0;
+    border-radius: 3px;
+}
+form button{
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 8px 16px ;
+    border-radius: 3px;
+}
+
+footer{
+    height: 100px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
